@@ -1,0 +1,10 @@
+Study plan fingerprint
+
+These SHA-256 values were published before the website list was downloaded.
+They let a reader confirm later that the plan and code were not changed.
+
+PLAN.md        3ea39ca4a7e52e1c72dc42114865913ff3ead9892daa4d972e19857e58c3f765
+source.sha256  a643f7f40cf5825f42809af07cd24ae8ac9d70cc67f63c90f4187b5d8a1fefad
+
+PLAN.md holds the sampling rule, sample size, measurements and decision rule.
+source.sha256 lists the SHA-256 value of every program and test file and of PLAN.md.
