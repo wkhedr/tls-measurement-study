@@ -8,3 +8,17 @@ source.sha256  a643f7f40cf5825f42809af07cd24ae8ac9d70cc67f63c90f4187b5d8a1fefad
 
 PLAN.md holds the sampling rule, sample size, measurements and decision rule.
 source.sha256 lists the SHA-256 value of every program and test file and of PLAN.md.
+
+
+Extra visit from Virginia, United States
+
+These SHA-256 values were published before the first connection of the extra visit.
+
+PLAN.md     db58c680a5d91e5661046870ce8fd0db96c97c5c8f979f03b5609e2cbd09b224
+programs    b542c1e017d1692b19e00653480434e2d5cf5891a80dac460a76c99973032abf
+client      9c5c9022600375778a498d75ba29ba931e680d2eea2bd9d2d327f42372dd210a
+site list   fe93bce4b9369ffa1f17d48ce0275c9921fca0cab3deff134e350ccccc8d0120
+
+PLAN.md holds the settings, checks, measures and reading rule of the extra visit.
+The programs value covers the names and contents of all program and test files.
+The client value is for the compiled BoringSSL client.
